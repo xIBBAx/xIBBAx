@@ -1,9 +1,14 @@
 # Ibrahim Sultan
 
-**AI/ML Software Engineer** · Generative AI · RAG · Document Intelligence
+AI/ML Systems Engineer based in Mumbai, India. Building production retrieval, evaluation, and LLM routing systems alongside independent creative software including **Clayvoyant**, **Ochrebound**, and **Somewhere For You**.
 
-I build production AI systems end to end, from retrieval and LLM orchestration to the APIs and interfaces people use every day. Most of my recent work is in legal tech: RAG over judgments and statutes, OCR and document parsing, and AI-assisted drafting that goes all the way to a finished PDF.
+## Projects
 
-I work mainly in Python (FastAPI) and TypeScript (React, Next.js), use ChromaDB, Milvus, and Vespa for vector search, and ship with Docker.
+- **Portfolio:** https://ibrahimsultan.com/
+- **Clayvoyant** — Plain-text procedural clay stop-motion film engine ([Project](https://ibrahimsultan.com/clayvoyant) · [Docs](https://xibbax.github.io/clayvoyant/) · [Repo](https://github.com/xIBBAx/clayvoyant))
+- **Ochrebound** — 2.5D painterly browser adventure platformer ([Project](https://ibrahimsultan.com/ochrebound/arrival))
+- **Somewhere For You** — Explorable 3D browser world rooted in Indian traditions ([Project](https://ibrahimsultan.com/somewhere) · [Repo](https://github.com/xIBBAx/somewhere-for-you))
 
-[Email](mailto:ibrahimsultan4705@gmail.com) · [LinkedIn](https://www.linkedin.com/in/-ibrahim-sultan/) · [Medium](https://medium.com/@xIBBAx)
+## Links
+
+https://ibrahimsultan.com/ · [LinkedIn](https://www.linkedin.com/in/-ibrahim-sultan/) · [X](https://x.com/Ibrahimsultan__)
