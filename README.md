@@ -1,14 +1,18 @@
 # Ibrahim Sultan
 
-AI/ML Systems Engineer based in Mumbai, India. Building production retrieval, evaluation, and LLM routing systems alongside independent creative software including **Clayvoyant**, **Ochrebound**, and **Somewhere For You**.
+AI/ML systems engineer in Mumbai, India. At work I build the backend and infrastructure that generative AI runs on: search that cites its sources, routing and failover between models, offline evals and LLM cost accounting. In my own time I make worlds you can play.
 
 ## Projects
 
-- **Portfolio:** https://ibrahimsultan.com/
-- **Clayvoyant** — Plain-text procedural clay stop-motion film engine ([Project](https://ibrahimsultan.com/clayvoyant) · [Docs](https://xibbax.github.io/clayvoyant/) · [Repo](https://github.com/xIBBAx/clayvoyant))
-- **Ochrebound** — 2.5D painterly browser adventure platformer ([Project](https://ibrahimsultan.com/ochrebound/arrival))
-- **Somewhere For You** — Explorable 3D browser world rooted in Indian traditions ([Project](https://ibrahimsultan.com/somewhere) · [Repo](https://github.com/xIBBAx/somewhere-for-you))
+**[Ochrebound](https://github.com/xIBBAx/ochrebound)**. A painted 2.5D platformer you play in the browser, built solo on a GTX 1660 Ti laptop with Unity WebGL.
+[Play it](https://ochrebound.ibrahimsultan.com/) · [Project page](https://ibrahimsultan.com/ochrebound) · [Field Guide](https://docs.ochrebound.ibrahimsultan.com/)
 
-## Links
+**[Clayvoyant](https://github.com/xIBBAx/clayvoyant)**. Clay stop-motion films written as plain text, made to help people see a scam coming.
+[Project page](https://ibrahimsultan.com/clayvoyant) · [Docs](https://xibbax.github.io/clayvoyant/)
 
-https://ibrahimsultan.com/ · [LinkedIn](https://www.linkedin.com/in/-ibrahim-sultan/) · [X](https://x.com/Ibrahimsultan__)
+**[Somewhere, For You](https://github.com/xIBBAx/somewhere-for-you)**. An explorable 3D world in the browser, rooted in Indian traditions, that you can make for someone.
+[Project page](https://ibrahimsultan.com/somewhere)
+
+## Elsewhere
+
+[ibrahimsultan.com](https://ibrahimsultan.com/) · [LinkedIn](https://www.linkedin.com/in/-ibrahim-sultan/) · [X](https://x.com/Ibrahimsultan__)
