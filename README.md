@@ -4,7 +4,7 @@ AI/ML systems engineer in Mumbai, India. At work I build the backend and infrast
 
 ## Projects
 
-**[Ochrebound](https://github.com/xIBBAx/ochrebound)**. A painted 2.5D platformer you play in the browser, built solo on a GTX 1660 Ti laptop with Unity WebGL.
+**[Ochrebound](https://github.com/xIBBAx/ochrebound)**. A painted 2.5D exploration game you play in the browser (Wander open now, story chapters in production), built solo on a GTX 1660 Ti laptop with Unity WebGL.
 [Play it](https://ochrebound.ibrahimsultan.com/) · [Project page](https://ibrahimsultan.com/ochrebound) · [Field Guide](https://docs.ochrebound.ibrahimsultan.com/) · [itch.io](https://xibbax.itch.io/ochrebound)
 
 **[Clayvoyant](https://github.com/xIBBAx/clayvoyant)**. Clay stop-motion films written as plain text, made to help people see a scam coming.
