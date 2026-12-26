@@ -4,6 +4,9 @@ AI/ML systems engineer in Mumbai, India. At work I build the backend and infrast
 
 ## Projects
 
+**[GullyLingo](https://github.com/xIBBAx/GullyLingo)**. Practise ordering chai or asking an auto driver to use the meter in ten Indian languages. I built it with Sarvam speech tools and made six city packs you can take offline.
+[Order chai in Hindi](https://xibbax.github.io/GullyLingo/?scene=agent&speak=hi) · [Hear how a pause changes a reply](https://xibbax.github.io/GullyLingo/?scene=report&listen=hi-p100-t65) · [Project page](https://ibrahimsultan.com/projects/gullylingo)
+
 **[Ochrebound](https://github.com/xIBBAx/ochrebound)**. A painted 2.5D exploration game you play in the browser (Wander open now, story chapters in production), built solo on a GTX 1660 Ti laptop with Unity WebGL.
 [Play it](https://ochrebound.ibrahimsultan.com/) · [Project page](https://ibrahimsultan.com/ochrebound) · [Field Guide](https://docs.ochrebound.ibrahimsultan.com/) · [itch.io](https://xibbax.itch.io/ochrebound)
 
